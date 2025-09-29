@@ -20,16 +20,14 @@ INITIAL {
 
 BREAKPOINT { 
 
-VERBATIM 
 	if (v > vmax) { 
-		vmax = v; 
-		tmax = t;               
+		vmax = v
+		tmax = t
 	}           
 
 	if (v < vmin) { 
-		vmin = v; 
-		tmin = t;               
+		vmin = v
+		tmin = t
 	}           
    
-ENDVERBATIM 
 }               
